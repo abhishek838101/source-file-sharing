@@ -1,0 +1,79 @@
+/* Basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Ribbon styles */
+.ribbon {
+    background-color: #007BFF; /* Blue Ribbon Color */
+    color: white;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Ensure the ribbon stays on top */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Add subtle shadow for a sleek look */
+    padding: 10px 20px;
+}
+
+.ribbon-content {
+    display: flex; /* Use flexbox to align content */
+    justify-content: space-between; /* Place text on the left and buttons on the right */
+    align-items: center; /* Vertically center the items */
+    width: 100%;
+}
+
+.ribbon-text {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.auth-buttons {
+    display: flex; /* Make the buttons inline */
+    gap: 15px; /* Add space between buttons */
+}
+
+.auth-buttons .btn {
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.auth-buttons .btn:hover {
+    background-color: white;
+    color: #007BFF;
+    border-color: #007BFF;
+}
+
+.auth-buttons .btn-outline-light {
+    color: white;
+    border: 1px solid white;
+}
+
+.auth-buttons .btn-outline-light:hover {
+    background-color: white;
+    color: #007BFF;
+    border-color: #007BFF;
+}
+
+/* Content below ribbon */
+.container {
+    padding-top: 80px; /* Add space for the ribbon */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .ribbon-text {
+        font-size: 20px; /* Adjust text size for smaller screens */
+    }
+}
